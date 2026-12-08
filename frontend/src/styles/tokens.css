@@ -1,0 +1,91 @@
+/* Hallmark · genre: playful · theme: hum (deal: manual) · shape: app screen · signature: live group expense ledger and settle-up simplification plan · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E5 S5 R4 V5 · weakest: H, dense mobile split controls risked visual crowding; separated ledger rows from settle-up transfers with clear paper steps */
+/* Hallmark · waive 47b · no device mock frames used; app screen renders live ledger controls directly */
+
+:root {
+  /* Hum paper, ink & rules (warm grained cream, blue-black ink) */
+  --color-paper: oklch(97% 0.012 95);
+  --color-paper-2: oklch(94.5% 0.018 95);
+  --color-paper-3: oklch(91% 0.022 95);
+  --color-card: oklch(98.8% 0.007 95);
+  --color-edge: oklch(83% 0.04 88);
+
+  --color-ink: oklch(20% 0.014 255);
+  --color-ink-2: oklch(29% 0.014 255);
+  --color-muted: oklch(45% 0.014 255);
+  --color-rule: oklch(86% 0.016 95);
+  --color-field-border: oklch(68% 0.018 95);
+
+  /* Hum full-palette playful accents: pear primary, cobalt links/focus, coral owed, mint credit */
+  --color-accent: oklch(87% 0.175 96);
+  --color-accent-deep: oklch(72% 0.16 92);
+  --color-accent-ink: oklch(20% 0.014 255);
+  --color-accent-soft: oklch(94% 0.06 96);
+
+  --color-accent-2: oklch(48% 0.17 250);
+  --color-accent-2-soft: oklch(94% 0.03 250);
+  --color-focus: oklch(48% 0.17 250);
+
+  --color-accent-3: oklch(54% 0.2 24);
+  --color-accent-3-soft: oklch(94.5% 0.04 24);
+
+  --color-mint: oklch(82% 0.15 152);
+  --color-mint-deep: oklch(38% 0.115 155);
+  --color-mint-soft: oklch(94% 0.045 152);
+
+  --color-error: oklch(52% 0.21 25);
+  --color-error-soft: oklch(95% 0.035 25);
+
+  /* Subtle paper texture URIs from Hum */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+
+  /* Typography */
+  --font-display: "Chillax", ui-rounded, ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Chillax", ui-rounded, ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: "Geist Mono", ui-monospace, monospace;
+
+  /* App Screen fixed 1.15 type scale */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.15rem;
+  --text-title: 1.32rem;
+  --text-head: 1.625rem;
+  --text-figure: 1.85rem;
+
+  /* Spacing scale */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+
+  /* Radii & borders */
+  --radius-card: 24px;
+  --radius-stock: 16px;
+  --radius-input: 12px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+
+  /* Shadows & z-index ladder */
+  --shadow-card: 0 1px 2px oklch(20% 0.014 255 / 0.06), 0 10px 24px -14px oklch(20% 0.014 255 / 0.18);
+  --shadow-raised: 0 2px 4px oklch(20% 0.014 255 / 0.08), 0 16px 32px -12px oklch(20% 0.014 255 / 0.22);
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-snap: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 320ms;
+
+  --container: 1320px;
+}

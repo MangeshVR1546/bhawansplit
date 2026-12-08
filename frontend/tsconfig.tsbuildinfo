@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/authscreen.tsx","./src/components/expensemodal.tsx","./src/components/groupmodals.tsx","./src/components/icons.tsx","./src/components/ledgerpanel.tsx","./src/components/modaldialog.tsx","./src/components/settleuppanel.tsx","./src/utils/money.ts"],"version":"5.7.3"}
